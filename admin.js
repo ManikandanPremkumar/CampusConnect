@@ -32,7 +32,7 @@ async function updateStatistics() {
     try {
 
         const response = await fetch(
-            "http://localhost:5000/api/statistics",
+            "https://campusconnect-e8h7.onrender.com/api/statistics",
             {
                 method: "GET",
                 headers: {
@@ -71,7 +71,7 @@ async function displayEvents() {
 
     try {
         const response = await fetch(
-            "http://localhost:5000/api/events"
+            "https://campusconnect-e8h7.onrender.com/api/events"
         );
 
         const events = await response.json();
@@ -169,7 +169,7 @@ eventForm.addEventListener("submit", async function(e) {
 
         if (editingEventId !== null) {
             response = await fetch(
-                "http://localhost:5000/api/events/" + editingEventId,
+                "https://campusconnect-e8h7.onrender.com/api/events/" + editingEventId,
                 {
                     method: "PUT",
                     headers: {
@@ -181,7 +181,7 @@ eventForm.addEventListener("submit", async function(e) {
             );
         } else {
             response = await fetch(
-                "http://localhost:5000/api/events",
+                "https://campusconnect-e8h7.onrender.com/api/events",
                 {
                     method: "POST",
                     headers: {
@@ -223,7 +223,7 @@ eventForm.addEventListener("submit", async function(e) {
 async function editEvent(id) {
     try {
         const response = await fetch(
-            "http://localhost:5000/api/events"
+            "https://campusconnect-e8h7.onrender.com/api/events"
         );
 
         const events = await response.json();
@@ -279,7 +279,7 @@ async function deleteEvent(id) {
 
     try {
         const response = await fetch(
-            "http://localhost:5000/api/events/" + id,
+            "https://campusconnect-e8h7.onrender.com/api/events/" + id,
             {
                 method: "DELETE",
                 headers: {
@@ -315,7 +315,7 @@ async function displayRegistrations() {
     try {
 
         const response = await fetch(
-            "http://localhost:5000/api/registrations",
+            "https://campusconnect-e8h7.onrender.com/api/registrations",
             {
                 method: "GET",
                 headers: {

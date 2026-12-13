@@ -116,7 +116,7 @@ if (signupForm) {
             showMessage(message, "Creating your account...", "success");
 
             const response = await fetch(
-                "http://localhost:5000/api/students/register",
+                "https://campusconnect-e8h7.onrender.com/api/students/register",
                 {
                     method: "POST",
 
@@ -203,7 +203,7 @@ if (loginForm) {
             showMessage(message, "Verifying login...", "success");
 
             const response = await fetch(
-                "http://localhost:5000/api/students/login",
+                "https://campusconnect-e8h7.onrender.com/api/students/login",
                 {
                     method: "POST",
 
@@ -353,7 +353,7 @@ if (myEventsContainer) {
             myEventsContainer.textContent = "Loading your events...";
 
             const response = await fetch(
-                "http://localhost:5000/api/student/registrations",
+                "https://campusconnect-e8h7.onrender.com/api/student/registrations",
                 {
                     method: "GET",
                     headers: {
@@ -485,7 +485,7 @@ if (editButton && editForm) {
         message.style.color = "blue";
 
         const response = await fetch(
-            "http://localhost:5000/api/students/profile",
+            "https://campusconnect-e8h7.onrender.com/api/students/profile",
             {
                 method: "PUT",
 

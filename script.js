@@ -32,7 +32,7 @@ async function displayAdminEvents() {
 
     try {
         const response = await fetch(
-            "http://localhost:5000/api/events"
+            "https://campusconnect-e8h7.onrender.com/api/events"
         );
 
         if (!response.ok) {
@@ -295,7 +295,7 @@ registrationForm.addEventListener("submit", async function (event) {
     try {
 
         const response = await fetch(
-            "http://localhost:5000/api/registrations",
+            "https://campusconnect-e8h7.onrender.com/api/registrations",
             {
                 method: "POST",
                 headers: {
