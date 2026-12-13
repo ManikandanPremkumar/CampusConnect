@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusConnect | Discover Campus Life</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <a href="#" class="logo">
+            <span class="logo-icon">C</span>
+            Campus<span>Connect</span>
+        </a>
+
+        <nav id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#events">Explore Events</a>
+            <a href="#about">About</a>
+        </nav>
+
+       <div class="nav-actions">
+    <a href="login.html" class="login-link">Login</a>
+    <a href="signup.html" class="nav-button">Sign Up ↗</a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+</div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                ✦ YOUR CAMPUS. YOUR COMMUNITY.
+            </div>
+
+            <h1>
+                Make Every Campus
+                <span>Moment Count.</span>
+            </h1>
+
+            <p>
+                Discover exciting events, meet amazing people
+                and create unforgettable memories.
+                Your campus life starts here.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#events" class="primary-btn">
+                    Explore Events <span>↗</span>
+                </a>
+
+                <a href="#about" class="secondary-btn">
+                    Discover More
+                </a>
+            </div>
+
+            <div class="hero-stats">
+
+                <div>
+                    <h3>50+</h3>
+                    <p>Campus Events</p>
+                </div>
+
+                <div>
+                    <h3>1K+</h3>
+                    <p>Students</p>
+                </div>
+
+                <div>
+                    <h3>20+</h3>
+                    <p>Organizers</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1000"
+                alt="Students attending a campus event"
+            >
+
+            <div class="floating-card">
+                <span class="live-dot"></span>
+                <div>
+                    <strong>Campus is Alive!</strong>
+                    <small>Discover what's happening</small>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EVENT SECTION -->
+
+    <section class="events-section" id="events">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="section-tag">DISCOVER & PARTICIPATE</span>
+                <h2>Explore <span>Events.</span></h2>
+                <p>Find your next unforgettable campus experience.</p>
+            </div>
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search events..."
+                >
+            </div>
+
+        </div>
+
+
+        <!-- CATEGORY FILTERS -->
+
+        <div class="filters">
+
+            <button class="filter-btn active" data-category="All">
+                All Events
+            </button>
+
+            <button class="filter-btn" data-category="Technical">
+                💻 Technical
+            </button>
+
+            <button class="filter-btn" data-category="Cultural">
+                🎭 Cultural
+            </button>
+
+            <button class="filter-btn" data-category="Sports">
+                ⚽ Sports
+            </button>
+
+            <button class="filter-btn" data-category="Workshop">
+                🎓 Workshop
+            </button>
+
+        </div>
+
+
+        <!-- EVENT CARDS -->
+
+        <div class="event-grid" id="eventGrid">
+
+            <article class="event-card" data-category="Technical">
+
+                <div class="event-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700"
+                        alt="Technology event"
+                    >
+                    <span class="category-label">TECHNICAL</span>
+                </div>
+
+                <div class="event-info">
+
+                    <div class="event-date">DEC 15, 2026</div>
+
+                    <h3>Tech Fest 2026</h3>
+
+                    <p>
+                        Explore technology, innovation and
+                        exciting technical competitions.
+                    </p>
+
+                    <div class="event-bottom">
+                        <span>📍 Main Auditorium</span>
+                        <button class="register-btn"
+                            data-event="Tech Fest 2026">
+                            Register ↗
+                        </button>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <article class="event-card" data-category="Cultural">
+
+                <div class="event-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=700"
+                        alt="College cultural festival"
+                    >
+                    <span class="category-label cultural">CULTURAL</span>
+                </div>
+
+                <div class="event-info">
+
+                    <div class="event-date">DEC 20, 2026</div>
+
+                    <h3>Rhythm – Cultural Fest</h3>
+
+                    <p>
+                        Celebrate music, dance, art and
+                        extraordinary student talents.
+                    </p>
+
+                    <div class="event-bottom">
+                        <span>📍 Open Air Theatre</span>
+                        <button class="register-btn"
+                            data-event="Rhythm Cultural Fest">
+                            Register ↗
+                        </button>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <article class="event-card" data-category="Sports">
+
+                <div class="event-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=700"
+                        alt="College sports event"
+                    >
+                    <span class="category-label sports">SPORTS</span>
+                </div>
+
+                <div class="event-info">
+
+                    <div class="event-date">DEC 22, 2026</div>
+
+                    <h3>Champions League</h3>
+
+                    <p>
+                        Bring your team spirit and compete
+                        in exciting sporting events.
+                    </p>
+
+                    <div class="event-bottom">
+                        <span>📍 College Ground</span>
+                        <button class="register-btn"
+                            data-event="Champions League">
+                            Register ↗
+                        </button>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <article class="event-card" data-category="Workshop">
+
+                <div class="event-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=700"
+                        alt="Student workshop"
+                    >
+                    <span class="category-label workshop">WORKSHOP</span>
+                </div>
+
+                <div class="event-info">
+
+                    <div class="event-date">DEC 25, 2026</div>
+
+                    <h3>Web Development Workshop</h3>
+
+                    <p>
+                        Learn modern web technologies and
+                        build your first website.
+                    </p>
+
+                    <div class="event-bottom">
+                        <span>📍 Computer Lab</span>
+                        <button class="register-btn"
+                            data-event="Web Development Workshop">
+                            Register ↗
+                        </button>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <p id="noResults" class="no-results" hidden>
+            No events found. Try another search.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section" id="about">
+
+        <div class="about-content">
+
+            <span class="section-tag">ABOUT CAMPUSCONNECT</span>
+
+            <h2>
+                Your Campus Life,
+                <span>One Platform.</span>
+            </h2>
+
+            <p>
+                CampusConnect brings students, event organizers
+                and college communities together.
+
+                Discover opportunities, participate in events
+                and make your college journey more memorable.
+            </p>
+
+            <a href="#events" class="primary-btn">
+                Find Your Next Event ↗
+            </a>
+
+        </div>
+
+        <div class="about-icon">
+            ✦
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">C</span>
+                Campus<span>Connect</span>
+            </a>
+
+            <p>
+                Connecting students. Creating memories.
+            </p>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 CampusConnect. Built for campus communities.
+        </div>
+
+    </footer>
+
+
+    <!-- REGISTRATION MODAL -->
+
+    <div class="modal" id="registrationModal">
+
+        <div class="modal-box">
+
+            <button class="close-btn" id="closeModal">×</button>
+
+            <span class="section-tag">JOIN THE EXPERIENCE</span>
+
+            <h2>Event Registration</h2>
+
+            <p id="selectedEvent">
+                Complete your details below.
+            </p>
+<form id="registrationForm">
+
+    <label for="studentName">Full Name</label>
+    <input
+        type="text"
+        id="studentName"
+        placeholder="Enter your name"
+        required
+    >
+
+    <label for="studentRegisterNumber">Register Number</label>
+    <input
+        type="text"
+        id="studentRegisterNumber"
+        placeholder="Enter your register number"
+        required
+    >
+
+    <label for="studentEmail">Email Address</label>
+    <input
+        type="email"
+        id="studentEmail"
+        placeholder="Enter your email"
+        required
+    >
+
+    <label for="studentDept">Department</label>
+    <select id="studentDept" required>
+        <option value="">Select department</option>
+        <option>CSE</option>
+        <option>ECE</option>
+        <option>EEE</option>
+        <option>Mechanical</option>
+        <option>Civil</option>
+        <option>Other</option>
+    </select>
+
+    <button type="submit" class="primary-btn submit-btn">
+        Confirm Registration
+    </button>
+
+</form>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
